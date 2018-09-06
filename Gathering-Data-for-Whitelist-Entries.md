@@ -1,4 +1,4 @@
-# Gathering Data
+## Gathering the Data
 
 To help gather the information necessary, please follow the following steps:
 
@@ -13,7 +13,7 @@ The final result should look similar to the following:
 
 ![screenshot_20171031_203708](https://user-images.githubusercontent.com/246386/32245194-46c45428-be7b-11e7-840d-758f20774af9.png)
 
-# Helping find the right rules
+## Helping find the right rules
 
 If you want to help in finding the right rules to apply, please read on. Please do note however that the following is based on experience and knowledge of the underlying protocols, an may not work (or a slightly different set of steps may be required).
 
